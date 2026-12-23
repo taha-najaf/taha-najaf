@@ -1,26 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="68" viewBox="0 0 880 68" role="img" aria-label="Amir Taha Najaf — University of Isfahan">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="86" viewBox="0 0 880 86" role="img" aria-label="Closing prompt: go test PASS, kernel idle">
 <defs>
-  <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0%" stop-color="#0b0f17"/>
-    <stop offset="50%" stop-color="#111827"/>
-    <stop offset="100%" stop-color="#0b0f17"/>
-  </linearGradient>
-  <linearGradient id="waveG" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0%" stop-color="#10b981" stop-opacity="0.1"/>
-    <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.85"/>
-    <stop offset="100%" stop-color="#10b981" stop-opacity="0.1"/>
-  </linearGradient>
+  <clipPath id="fclip"><rect x="0.5" y="0.5" width="879" height="85" rx="12"/></clipPath>
 </defs>
 <style>
-  text { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; }
-  .mono { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace; }
-  @keyframes wave { 0%{stroke-dashoffset:0} 100%{stroke-dashoffset:-64} }
-  .wf { stroke-dasharray: 12 4; animation: wave 3.6s linear infinite; }
+  text { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace; white-space: pre; }
+  @keyframes blink { 0%,49%{opacity:1} 50%,100%{opacity:0} }
+  .cur { animation: blink 1.05s steps(1) infinite; }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<rect width="880" height="68" rx="12" fill="url(#fbg)"/>
-<path d="M 24 34 L 180 34 Q 194 18 208 34 T 236 34 L 300 34" fill="none" stroke="url(#waveG)" stroke-width="1.5" class="wf"/>
-<path d="M 580 34 L 644 34 Q 658 18 672 34 T 700 34 L 856 34" fill="none" stroke="url(#waveG)" stroke-width="1.5" class="wf"/>
-<text x="440" y="31" class="mono" font-size="11" font-weight="600" fill="#cbd5e1" text-anchor="middle" letter-spacing="1.6">AMIR TAHA NAJAF</text>
-<text x="440" y="48" class="mono" font-size="9.5" fill="#64748b" text-anchor="middle" letter-spacing="1">UNIVERSITY OF ISFAHAN · COMPUTER ENGINEERING</text>
-<rect x="0.5" y="0.5" width="879" height="67" rx="11.5" fill="none" stroke="#283548"/>
+<g clip-path="url(#fclip)">
+  <rect width="880" height="86" fill="#13111c"/>
+  <rect width="880" height="24" fill="#211d30"/>
+  <line x1="0" y1="24" x2="880" y2="24" stroke="#312b47"/>
+  <text x="18" y="16" font-size="9.5" fill="#6a6287">session://taha-najaf</text>
+  <text x="862" y="16" font-size="9.5" fill="#6a6287" text-anchor="end">kernel idle</text>
+  <text x="24" y="48" font-size="12" fill="#74c7ec">$<tspan fill="#f2eefc"> go test ./...</tspan>   <tspan fill="#a6e3a1">PASS</tspan>  <tspan fill="#6a6287">(ok github.com/taha-najaf/profile 0.014s)</tspan></text>
+  <text x="24" y="69" font-size="11.5" fill="#8e85ad">thanks for stopping by — let's build something thoughtful.<tspan fill="#fab387" class="cur">_</tspan></text>
+</g>
+<rect x="0.5" y="0.5" width="879" height="85" rx="11.5" fill="none" stroke="#312b47"/>
 </svg>

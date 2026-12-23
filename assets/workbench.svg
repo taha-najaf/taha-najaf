@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="330" viewBox="0 0 880 330" role="img" aria-label="Go Backend and M.Sc. Data Science Workbench for taha-najaf">
+<defs>
+  <clipPath id="wclip"><rect x="0.5" y="0.5" width="879" height="329" rx="14"/></clipPath>
+</defs>
+<style>
+  text { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; }
+  .mono { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace; white-space: pre; }
+  @keyframes reqGo { 0%{transform:translateX(0);opacity:0} 15%{opacity:1} 85%{opacity:1} 100%{transform:translateX(190px);opacity:0} }
+  @keyframes barBeat { 0%,100%{opacity:0.65} 50%{opacity:1} }
+  .rq0 { animation: reqGo 2.6s linear infinite; }
+  .rq1 { animation: reqGo 2.9s linear 0.9s infinite; }
+  .rq2 { animation: reqGo 2.4s linear 1.5s infinite; }
+  .sp { animation: barBeat 2.2s ease-in-out infinite; }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#wclip)">
+  <rect width="880" height="330" fill="#13111c"/>
+
+  <!-- LEFT PANE: backend_runtime.go -->
+  <rect x="16" y="16" width="414" height="298" rx="11" fill="#1a1726" stroke="#312b47"/>
+  <rect x="16" y="16" width="414" height="32" rx="11" fill="#211d30"/>
+  <rect x="16" y="34" width="414" height="14" fill="#211d30"/>
+  <line x1="16" y1="48" x2="430" y2="48" stroke="#312b47"/>
+  <circle cx="32" cy="32" r="3.8" fill="#74c7ec"/>
+  <text x="43" y="36" class="mono" font-size="10.8" fill="#f2eefc">backend_runtime.go</text>
+  <text x="414" y="36" class="mono" font-size="9.5" fill="#74c7ec" text-anchor="end">golang</text>
+
+  <!-- Goroutine pipeline diagram -->
+  <rect x="34" y="64" width="378" height="92" rx="8" fill="#151220" stroke="#262138"/>
+  <text x="46" y="81" class="mono" font-size="8.8" fill="#8e85ad">HTTP / gRPC  --&gt;  mux  --&gt;  workers  --&gt;  DB / Cache</text>
+
+  <rect x="46" y="96" width="54" height="44" rx="6" fill="#211d30" stroke="#74c7ec" stroke-opacity="0.65"/>
+  <text x="73" y="116" class="mono" font-size="8.5" fill="#f2eefc" text-anchor="middle">HTTP</text>
+  <text x="73" y="128" class="mono" font-size="7.5" fill="#74c7ec" text-anchor="middle">gRPC</text>
+
+  <line x1="102" y1="104" x2="312" y2="104" stroke="#312b47" stroke-width="1.2"/>
+  <line x1="102" y1="118" x2="312" y2="118" stroke="#312b47" stroke-width="1.2"/>
+  <line x1="102" y1="132" x2="312" y2="132" stroke="#312b47" stroke-width="1.2"/>
+
+  <rect x="104" y="100.5" width="16" height="7" rx="3.5" fill="#74c7ec" class="rq0"/>
+  <rect x="104" y="114.5" width="16" height="7" rx="3.5" fill="#a6e3a1" class="rq1"/>
+  <rect x="104" y="128.5" width="16" height="7" rx="3.5" fill="#fab387" class="rq2"/>
+
+  <rect x="172" y="96" width="66" height="15" rx="4" fill="#1a1726" stroke="#74c7ec" stroke-opacity="0.5"/>
+  <text x="205" y="106.5" class="mono" font-size="7.2" fill="#74c7ec" text-anchor="middle">worker #1</text>
+  <rect x="172" y="111" width="66" height="15" rx="4" fill="#1a1726" stroke="#a6e3a1" stroke-opacity="0.5"/>
+  <text x="205" y="121.5" class="mono" font-size="7.2" fill="#a6e3a1" text-anchor="middle">worker #2</text>
+  <rect x="172" y="126" width="66" height="15" rx="4" fill="#1a1726" stroke="#fab387" stroke-opacity="0.5"/>
+  <text x="205" y="136.5" class="mono" font-size="7.2" fill="#fab387" text-anchor="middle">worker #3</text>
+
+  <rect x="314" y="96" width="84" height="44" rx="6" fill="#211d30" stroke="#a6e3a1" stroke-opacity="0.6"/>
+  <text x="356" y="116" class="mono" font-size="8.2" fill="#a6e3a1" text-anchor="middle">PostgreSQL</text>
+  <text x="356" y="128" class="mono" font-size="7.2" fill="#6a6287" text-anchor="middle">cache · sql</text>
+
+  <!-- Latency spark bars -->
+  <text x="34" y="179" class="mono" font-size="9" fill="#8e85ad">p50 <tspan fill="#a6e3a1">1.4ms</tspan>   ·   p99 <tspan fill="#f9e2af">5.8ms</tspan>   ·   concurrent pipelines</text>
+  <g class="sp">
+    <rect x="318" y="170" width="5" height="11" rx="2" fill="#a6e3a1"/>
+    <rect x="327" y="166" width="5" height="15" rx="2" fill="#74c7ec"/>
+    <rect x="336" y="172" width="5" height="9" rx="2" fill="#a6e3a1"/>
+    <rect x="345" y="163" width="5" height="18" rx="2" fill="#f9e2af"/>
+    <rect x="354" y="168" width="5" height="13" rx="2" fill="#74c7ec"/>
+    <rect x="363" y="171" width="5" height="10" rx="2" fill="#a6e3a1"/>
+    <rect x="372" y="165" width="5" height="16" rx="2" fill="#fab387"/>
+    <rect x="381" y="169" width="5" height="12" rx="2" fill="#74c7ec"/>
+    <rect x="390" y="173" width="5" height="8" rx="2" fill="#a6e3a1"/>
+    <rect x="399" y="167" width="5" height="14" rx="2" fill="#cba6f7"/>
+  </g>
+
+  <text x="34" y="203" class="mono" font-size="9.2" fill="#6a6287">BACKEND &amp; SYSTEMS STACK</text>
+  <rect x="34.0" y="214" width="90.4" height="22" rx="6" fill="#151220" stroke="#312b47"/><circle cx="44.0" cy="225" r="2.6" fill="#74c7ec"/><text x="52.0" y="228.5" class="mono" font-size="9.5" fill="#cfc8e8">Go (Golang)</text><rect x="131.4" y="214" width="90.4" height="22" rx="6" fill="#151220" stroke="#312b47"/><circle cx="141.4" cy="225" r="2.6" fill="#74c7ec"/><text x="149.4" y="228.5" class="mono" font-size="9.5" fill="#cfc8e8">REST / gRPC</text><rect x="228.8" y="214" width="90.4" height="22" rx="6" fill="#151220" stroke="#312b47"/><circle cx="238.8" cy="225" r="2.6" fill="#a6e3a1"/><text x="246.8" y="228.5" class="mono" font-size="9.5" fill="#cfc8e8">Concurrency</text><rect x="326.2" y="214" width="84.0" height="22" rx="6" fill="#151220" stroke="#312b47"/><circle cx="336.2" cy="225" r="2.6" fill="#cba6f7"/><text x="344.2" y="228.5" class="mono" font-size="9.5" fill="#cfc8e8">PostgreSQL</text><rect x="34.0" y="242" width="58.4" height="22" rx="6" fill="#151220" stroke="#312b47"/><circle cx="44.0" cy="253" r="2.6" fill="#fab387"/><text x="52.0" y="256.5" class="mono" font-size="9.5" fill="#cfc8e8">SQLite</text><rect x="99.4" y="242" width="58.4" height="22" rx="6" fill="#151220" stroke="#312b47"/><circle cx="109.4" cy="253" r="2.6" fill="#89b4fa"/><text x="117.4" y="256.5" class="mono" font-size="9.5" fill="#cfc8e8">Docker</text><rect x="164.8" y="242" width="58.0" height="22" rx="6" fill="#151220" stroke="#312b47"/><circle cx="174.8" cy="253" r="2.6" fill="#f9e2af"/><text x="182.8" y="256.5" class="mono" font-size="9.5" fill="#cfc8e8">Linux</text><rect x="229.8" y="242" width="71.2" height="22" rx="6" fill="#151220" stroke="#312b47"/><circle cx="239.8" cy="253" r="2.6" fill="#f38ba8"/><text x="247.8" y="256.5" class="mono" font-size="9.5" fill="#cfc8e8">C++ / C#</text>
+
+  <!-- RIGHT PANE: data_science_profile.ipynb -->
+  <rect x="448" y="16" width="416" height="298" rx="11" fill="#1a1726" stroke="#312b47"/>
+  <rect x="448" y="16" width="416" height="32" rx="11" fill="#211d30"/>
+  <rect x="448" y="34" width="416" height="14" fill="#211d30"/>
+  <line x1="448" y1="48" x2="864" y2="48" stroke="#312b47"/>
+  <circle cx="464" cy="32" r="3.8" fill="#cba6f7"/>
+  <text x="475" y="36" class="mono" font-size="10.8" fill="#f2eefc">data_science_profile.ipynb</text>
+  <text x="848" y="36" class="mono" font-size="9.5" fill="#cba6f7" text-anchor="end">live stats</text>
+
+  <!-- Notebook readout lines -->
+  <text x="466" y="72" class="mono" font-size="10.2" fill="#cfc8e8"><tspan fill="#fab387">degree</tspan>   :  <tspan fill="#a6e3a1">M.Sc. Data Science</tspan></text>
+  <text x="466" y="91" class="mono" font-size="10.2" fill="#cfc8e8"><tspan fill="#fab387">prev</tspan>     :  B.Sc. Computer Engineering · Univ. of Isfahan</text>
+  <text x="466" y="110" class="mono" font-size="10.2" fill="#cfc8e8"><tspan fill="#fab387">github</tspan>   :  <tspan fill="#74c7ec">14 public repos</tspan> · <tspan fill="#f9e2af">6 followers</tspan> · up 3y 9m</text>
+
+  <text x="466" y="128" class="mono" font-size="8.6" fill="#6a6287">DATA SCIENCE &amp; AI</text>
+  <rect x="466.0" y="134" width="56.4" height="21" rx="6" fill="#151220" stroke="#312b47"/><circle cx="475.0" cy="144.5" r="2.5" fill="#cba6f7"/><text x="482.0" y="148" class="mono" font-size="9.2" fill="#cfc8e8">Python</text><rect x="529.4" y="134" width="62.8" height="21" rx="6" fill="#151220" stroke="#312b47"/><circle cx="538.4" cy="144.5" r="2.5" fill="#fab387"/><text x="545.4" y="148" class="mono" font-size="9.2" fill="#cfc8e8">PyTorch</text><rect x="599.2" y="134" width="94.8" height="21" rx="6" fill="#151220" stroke="#312b47"/><circle cx="608.2" cy="144.5" r="2.5" fill="#a6e3a1"/><text x="615.2" y="148" class="mono" font-size="9.2" fill="#cfc8e8">Scikit-learn</text><rect x="701.0" y="134" width="107.6" height="21" rx="6" fill="#151220" stroke="#312b47"/><circle cx="710.0" cy="144.5" r="2.5" fill="#74c7ec"/><text x="717.0" y="148" class="mono" font-size="9.2" fill="#cfc8e8">Pandas / NumPy</text><rect x="466.0" y="161" width="52.0" height="21" rx="6" fill="#151220" stroke="#312b47"/><circle cx="475.0" cy="171.5" r="2.5" fill="#f9e2af"/><text x="482.0" y="175" class="mono" font-size="9.2" fill="#cfc8e8">RL</text><rect x="525.0" y="161" width="82.0" height="21" rx="6" fill="#151220" stroke="#312b47"/><circle cx="534.0" cy="171.5" r="2.5" fill="#f38ba8"/><text x="541.0" y="175" class="mono" font-size="9.2" fill="#cfc8e8">LLM Agents</text>
+
+  <text x="466" y="196" class="mono" font-size="8.6" fill="#6a6287">PUBLIC LANGUAGE FOOTPRINT (AUTO-UPDATED DAILY)</text>
+  <text x="466" y="212" class="mono" font-size="9.8" fill="#cfc8e8">Python</text><rect x="530" y="204" width="196" height="8" rx="4" fill="#211d30"/><rect x="530" y="204" width="120.0" height="8" rx="4" fill="#cba6f7"/><text x="736" y="212" class="mono" font-size="9.5" fill="#8e85ad">61.2%</text><text x="466" y="232" class="mono" font-size="9.8" fill="#cfc8e8">C#</text><rect x="530" y="224" width="196" height="8" rx="4" fill="#211d30"/><rect x="530" y="224" width="56.1" height="8" rx="4" fill="#9f87f5"/><text x="736" y="232" class="mono" font-size="9.5" fill="#8e85ad">28.6%</text><text x="466" y="252" class="mono" font-size="9.8" fill="#cfc8e8">C++</text><rect x="530" y="244" width="196" height="8" rx="4" fill="#211d30"/><rect x="530" y="244" width="14.9" height="8" rx="4" fill="#f38ba8"/><text x="736" y="252" class="mono" font-size="9.5" fill="#8e85ad">7.6%</text><text x="466" y="272" class="mono" font-size="9.8" fill="#cfc8e8">PHP</text><rect x="530" y="264" width="196" height="8" rx="4" fill="#211d30"/><rect x="530" y="264" width="4.0" height="8" rx="4" fill="#fab387"/><text x="736" y="272" class="mono" font-size="9.5" fill="#8e85ad">1.1%</text><text x="466" y="292" class="mono" font-size="9.8" fill="#cfc8e8">MATLAB</text><rect x="530" y="284" width="196" height="8" rx="4" fill="#211d30"/><rect x="530" y="284" width="4.0" height="8" rx="4" fill="#f9e2af"/><text x="736" y="292" class="mono" font-size="9.5" fill="#8e85ad">0.6%</text>
+</g>
+<rect x="0.5" y="0.5" width="879" height="329" rx="13.5" fill="none" stroke="#312b47"/>
+</svg>

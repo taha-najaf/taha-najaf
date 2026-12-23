@@ -1,22 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="104" viewBox="0 0 420 104" role="img" aria-label="Pushdown Automata: Formal language PDA simulator with stack transitions">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="118" viewBox="0 0 420 118" role="img" aria-label="Pushdown automaton: state machine &amp; stack simulator in Python">
 <defs>
-  <linearGradient id="mbg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#111827"/>
-    <stop offset="100%" stop-color="#0b0f17"/>
-  </linearGradient>
+  <clipPath id="mc"><rect x="0.5" y="0.5" width="419" height="117" rx="11"/></clipPath>
+  <clipPath id="sc"><rect x="14" y="16" width="108" height="86" rx="8"/></clipPath>
 </defs>
 <style>
   text { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; }
-  .mono { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace; }
+  .mono { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace; white-space: pre; }
+  @keyframes pu{0%,100%{opacity:0.25}50%{opacity:1}}.push{animation:pu 2.4s ease-in-out infinite}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<rect width="420" height="104" rx="10" fill="url(#mbg)"/>
-<rect x="16" y="22" width="48" height="48" rx="10" fill="#0d1320" stroke="#283548"/>
-<rect x="30" y="34" width="20" height="6" rx="1.5" fill="#38bdf8"/><rect x="30" y="43" width="20" height="6" rx="1.5" fill="#10b981"/><rect x="30" y="52" width="20" height="6" rx="1.5" fill="#f59e0b"/>
-<text x="78" y="39" font-size="14" font-weight="700" fill="#f1f5f9">Pushdown Automata</text>
-<text x="402" y="38" class="mono" font-size="10.5" fill="#94a3b8" text-anchor="end">Python</text>
-<circle cx="352" cy="34.5" r="3.8" fill="#3572A5"/>
-<text x="78" y="60" font-size="11.5" fill="#94a3b8">Formal language PDA simulator with stack transitions</text>
-<rect x="78" y="72" width="114" height="18" rx="9" fill="#0f172a" stroke="#1f2937"/>
-<text x="86" y="84" class="mono" font-size="8.5" fill="#34d399">THEORY OF COMP</text>
-<rect x="0.5" y="0.5" width="419" height="103" rx="9.5" fill="none" stroke="#283548"/>
+<g clip-path="url(#mc)">
+  <rect width="420" height="118" fill="#13111c"/>
+  <rect x="14" y="16" width="108" height="86" rx="8" fill="#151220"/>
+  <g clip-path="url(#sc)">
+<line x1="32" y1="42" x2="62" y2="42" stroke="#74c7ec" stroke-width="1.4"/>
+            <line x1="62" y1="42" x2="62" y2="76" stroke="#cba6f7" stroke-width="1.4"/>
+            <circle cx="32" cy="42" r="9" fill="#13111c" stroke="#74c7ec" stroke-width="1.5"/>
+            <text x="32" y="45" class="mono" font-size="7" fill="#f2eefc" text-anchor="middle">q0</text>
+            <circle cx="62" cy="42" r="9" fill="#13111c" stroke="#cba6f7" stroke-width="1.5"/>
+            <text x="62" y="45" class="mono" font-size="7" fill="#f2eefc" text-anchor="middle">q1</text>
+            <circle cx="62" cy="76" r="9" fill="#13111c" stroke="#a6e3a1" stroke-width="1.5"/>
+            <circle cx="62" cy="76" r="6" fill="none" stroke="#a6e3a1" stroke-width="0.9"/>
+            <text x="62" y="79" class="mono" font-size="6.8" fill="#f2eefc" text-anchor="middle">qf</text>
+            <rect x="86" y="34" width="24" height="54" rx="3" fill="#1a1726" stroke="#312b47"/>
+            <rect x="90" y="70" width="16" height="12" rx="2" fill="#fab387"/>
+            <rect x="90" y="55" width="16" height="12" rx="2" fill="#74c7ec"/>
+            <rect x="90" y="40" width="16" height="12" rx="2" fill="#cba6f7" class="push"/>
+  </g>
+  <rect x="14.5" y="16.5" width="107" height="85" rx="7.5" fill="none" stroke="#262138"/>
+  <text x="136" y="42" font-size="14" font-weight="700" fill="#f2eefc">Pushdown automaton</text>
+  <circle cx="354.6" cy="37.5" r="3.8" fill="#3572A5"/>
+  <text x="402" y="41.5" class="mono" font-size="10.5" fill="#8e85ad" text-anchor="end">Python</text>
+  <text x="136" y="65" font-size="11.5" fill="#8e85ad">state machine &amp; stack simulator in Python</text>
+  <line x1="136" y1="84" x2="210" y2="84" stroke="#3572A5" stroke-opacity="0.5" stroke-width="2" stroke-linecap="round"/>
+</g>
+<rect x="0.5" y="0.5" width="419" height="117" rx="10.5" fill="none" stroke="#312b47"/>
 </svg>

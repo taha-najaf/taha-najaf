@@ -1,22 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="104" viewBox="0 0 420 104" role="img" aria-label="DOS Simulator: Command-line operating system shell simulation">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="118" viewBox="0 0 420 118" role="img" aria-label="DOS shell simulator: classic command-line shell built in C++">
 <defs>
-  <linearGradient id="mbg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#111827"/>
-    <stop offset="100%" stop-color="#0b0f17"/>
-  </linearGradient>
+  <clipPath id="mc"><rect x="0.5" y="0.5" width="419" height="117" rx="11"/></clipPath>
+  <clipPath id="sc"><rect x="14" y="16" width="108" height="86" rx="8"/></clipPath>
 </defs>
 <style>
   text { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; }
-  .mono { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace; }
+  .mono { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace; white-space: pre; }
+  @keyframes bl{0%,49%{opacity:1}50%,100%{opacity:0}}.bl{animation:bl 1s steps(1) infinite}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<rect width="420" height="104" rx="10" fill="url(#mbg)"/>
-<rect x="16" y="22" width="48" height="48" rx="10" fill="#0d1320" stroke="#283548"/>
-<text x="40" y="51" class="mono" font-size="14" font-weight="700" fill="#34d399" text-anchor="middle">&gt;_</text>
-<text x="78" y="39" font-size="14" font-weight="700" fill="#f1f5f9">DOS Simulator</text>
-<text x="402" y="38" class="mono" font-size="10.5" fill="#94a3b8" text-anchor="end">C++</text>
-<circle cx="352" cy="34.5" r="3.8" fill="#f34b7d"/>
-<text x="78" y="60" font-size="11.5" fill="#94a3b8">Command-line operating system shell simulation</text>
-<rect x="78" y="72" width="121" height="18" rx="9" fill="#0f172a" stroke="#1f2937"/>
-<text x="86" y="84" class="mono" font-size="8.5" fill="#34d399">SYSTEMS · SHELL</text>
-<rect x="0.5" y="0.5" width="419" height="103" rx="9.5" fill="none" stroke="#283548"/>
+<g clip-path="url(#mc)">
+  <rect width="420" height="118" fill="#13111c"/>
+  <rect x="14" y="16" width="108" height="86" rx="8" fill="#151220"/>
+  <g clip-path="url(#sc)">
+<rect x="22" y="26" width="92" height="66" rx="5" fill="#18121e" stroke="#fab387" stroke-opacity="0.5"/>
+            <text x="30" y="44" class="mono" font-size="8" fill="#f9e2af">C:\&gt; dir</text>
+            <text x="30" y="58" class="mono" font-size="7.5" fill="#fab387">BIN   SYS</text>
+            <text x="30" y="72" class="mono" font-size="8" fill="#f9e2af">C:\&gt; tree<tspan class="bl">_</tspan></text>
+  </g>
+  <rect x="14.5" y="16.5" width="107" height="85" rx="7.5" fill="none" stroke="#262138"/>
+  <text x="136" y="42" font-size="14" font-weight="700" fill="#f2eefc">DOS shell simulator</text>
+  <circle cx="373.8" cy="37.5" r="3.8" fill="#f34b7d"/>
+  <text x="402" y="41.5" class="mono" font-size="10.5" fill="#8e85ad" text-anchor="end">C++</text>
+  <text x="136" y="65" font-size="11.5" fill="#8e85ad">classic command-line shell built in C++</text>
+  <line x1="136" y1="84" x2="210" y2="84" stroke="#f34b7d" stroke-opacity="0.5" stroke-width="2" stroke-linecap="round"/>
+</g>
+<rect x="0.5" y="0.5" width="419" height="117" rx="10.5" fill="none" stroke="#312b47"/>
 </svg>

@@ -1,77 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="250" viewBox="0 0 420 250" role="img" aria-label="Nmap Port Scanner: Custom network reconnaissance &amp; port scanner in Python">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="254" viewBox="0 0 420 254" role="img" aria-label="Network port scanner: TCP probe scanner &amp; service discovery written in Python">
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#111827"/>
-    <stop offset="100%" stop-color="#0b0f17"/>
-  </linearGradient>
-  <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0%" stop-color="#10b981"/>
-    <stop offset="100%" stop-color="#38bdf8"/>
-  </linearGradient>
-  <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
-    <circle cx="1.5" cy="1.5" r="0.85" fill="#1e293b"/>
-  </pattern>
-  <clipPath id="stageClip">
-    <rect x="16" y="38" width="388" height="140" rx="8"/>
-  </clipPath>
+  <clipPath id="cardClip"><rect x="0.5" y="0.5" width="419" height="253" rx="12"/></clipPath>
+  <clipPath id="stageClip"><rect x="14" y="42" width="392" height="152" rx="8"/></clipPath>
   
 </defs>
 <style>
   text { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; }
-  .mono { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace; }
-  
-    @keyframes spin { from{transform:rotate(0deg)} to{transform:rotate(360deg)} }
-    @keyframes bp { 0%,100%{opacity:0.35} 50%{opacity:1} }
-    .sweep { transform-origin: 122px 108px; animation: spin 3.8s linear infinite; }
-    .blip1 { animation: bp 2.0s ease-in-out infinite; }
-    .blip2 { animation: bp 2.6s ease-in-out 0.9s infinite; }
-    
+  .mono { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace; white-space: pre; }
+  @keyframes prk0{0%,0%{opacity:0.35}8%,92%{opacity:1}100%{opacity:0.35}}.pr0{animation:prk0 5.5s linear infinite}@keyframes tmk0{0%,0%{opacity:0}6%,92%{opacity:1}100%{opacity:0}}.tm0{animation:tmk0 5.5s linear infinite}@keyframes prk1{0%,16%{opacity:0.35}24%,92%{opacity:1}100%{opacity:0.35}}.pr1{animation:prk1 5.5s linear infinite}@keyframes tmk1{0%,16%{opacity:0}22%,92%{opacity:1}100%{opacity:0}}.tm1{animation:tmk1 5.5s linear infinite}@keyframes prk2{0%,32%{opacity:0.35}40%,92%{opacity:1}100%{opacity:0.35}}.pr2{animation:prk2 5.5s linear infinite}@keyframes tmk2{0%,32%{opacity:0}38%,92%{opacity:1}100%{opacity:0}}.tm2{animation:tmk2 5.5s linear infinite}@keyframes prk3{0%,48%{opacity:0.35}56%,92%{opacity:1}100%{opacity:0.35}}.pr3{animation:prk3 5.5s linear infinite}@keyframes tmk3{0%,48%{opacity:0}54%,92%{opacity:1}100%{opacity:0}}.tm3{animation:tmk3 5.5s linear infinite}@keyframes prk4{0%,64%{opacity:0.35}72%,92%{opacity:1}100%{opacity:0.35}}.pr4{animation:prk4 5.5s linear infinite}@keyframes tmk4{0%,64%{opacity:0}70%,92%{opacity:1}100%{opacity:0}}.tm4{animation:tmk4 5.5s linear infinite}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<rect width="420" height="250" rx="12" fill="url(#bg)"/>
-<rect x="16" y="14" width="6" height="6" rx="3" fill="#10b981"/>
-<text x="29" y="21" class="mono" font-size="10" fill="#64748b" letter-spacing="0.8">SECURITY · SCANNER</text>
-<text x="404" y="21" class="mono" font-size="10" fill="#64748b" text-anchor="end">taha-najaf</text>
+<g clip-path="url(#cardClip)">
+  <rect width="420" height="254" fill="#13111c"/>
+  <!-- Editor tab chrome (no traffic lights, no // headers) -->
+  <rect width="420" height="32" fill="#211d30"/>
+  <line x1="0" y1="32" x2="420" y2="32" stroke="#312b47"/>
+  <path d="M 14 32 L 14 10 Q 14 6 18 6 L 137.6 6 Q 141.6 6 141.6 10 L 141.6 32 Z" fill="#13111c" stroke="#312b47" stroke-width="1"/>
+  <line x1="15" y1="32" x2="140.6" y2="32" stroke="#13111c" stroke-width="2"/>
+  <circle cx="26" cy="19" r="3.6" fill="#cba6f7"/>
+  <text x="36" y="22.5" class="mono" font-size="10.5" fill="#cfc8e8">port_probe.py</text>
+  <text x="404" y="22.5" class="mono" font-size="9.5" fill="#6a6287" text-anchor="end">taha-najaf</text>
 
-<rect x="16" y="38" width="388" height="140" rx="8" fill="#0d1320"/>
-<rect x="16" y="38" width="388" height="140" rx="8" fill="url(#dots)" opacity="0.65"/>
-<g clip-path="url(#stageClip)">
+  <!-- Stage -->
+  <rect x="14" y="42" width="392" height="152" rx="8" fill="#151220"/>
+  <g clip-path="url(#stageClip)">
 
-  <!-- Radar rings -->
-  <circle cx="122" cy="108" r="50" fill="none" stroke="#1b3a36" stroke-width="1"/>
-  <circle cx="122" cy="108" r="34" fill="none" stroke="#1b3a36" stroke-width="1"/>
-  <circle cx="122" cy="108" r="18" fill="none" stroke="#1b3a36" stroke-width="1"/>
-  <line x1="70" y1="108" x2="174" y2="108" stroke="#1b3a36" stroke-width="0.9"/>
-  <line x1="122" y1="56" x2="122" y2="160" stroke="#1b3a36" stroke-width="0.9"/>
+  <!-- Scanner source node -->
+  <circle cx="58" cy="116" r="22" fill="#cba6f7" fill-opacity="0.10" stroke="#cba6f7" stroke-width="1.5"/>
+  <text x="58" y="114" class="mono" font-size="8" fill="#f2eefc" text-anchor="middle">scan</text>
+  <text x="58" y="125" class="mono" font-size="7" fill="#cba6f7" text-anchor="middle">probe</text>
+  <path d="M 80 116 Q 124 68 162 68" fill="none" stroke="#312b47" stroke-width="1.2"/><circle cx="166" cy="68" r="4.5" fill="#13111c" stroke="#f38ba8" stroke-width="1.5" class="pr0"/><text x="176" y="71" class="mono" font-size="8" fill="#cfc8e8">:21</text><path d="M 80 116 Q 124 92 162 92" fill="none" stroke="#312b47" stroke-width="1.2"/><circle cx="166" cy="92" r="4.5" fill="#13111c" stroke="#a6e3a1" stroke-width="1.5" class="pr1"/><text x="176" y="95" class="mono" font-size="8" fill="#cfc8e8">:22</text><path d="M 80 116 Q 124 116 162 116" fill="none" stroke="#312b47" stroke-width="1.2"/><circle cx="166" cy="116" r="4.5" fill="#13111c" stroke="#a6e3a1" stroke-width="1.5" class="pr2"/><text x="176" y="119" class="mono" font-size="8" fill="#cfc8e8">:80</text><path d="M 80 116 Q 124 140 162 140" fill="none" stroke="#312b47" stroke-width="1.2"/><circle cx="166" cy="140" r="4.5" fill="#13111c" stroke="#74c7ec" stroke-width="1.5" class="pr3"/><text x="176" y="143" class="mono" font-size="8" fill="#cfc8e8">:443</text><path d="M 80 116 Q 124 164 162 164" fill="none" stroke="#312b47" stroke-width="1.2"/><circle cx="166" cy="164" r="4.5" fill="#13111c" stroke="#f38ba8" stroke-width="1.5" class="pr4"/><text x="176" y="167" class="mono" font-size="8" fill="#cfc8e8">:8080</text>
 
-  <!-- Rotating radar sweep -->
-  <g class="sweep">
-    <path d="M 122 108 L 171 98 A 50 50 0 0 0 152 68 Z" fill="#10b981" opacity="0.28"/>
-    <line x1="122" y1="108" x2="171" y2="98" stroke="#34d399" stroke-width="1.6"/>
+  <!-- Right terminal output -->
+  <rect x="214" y="50" width="176" height="132" rx="7" fill="#1a1726" stroke="#262138"/>
+  <line x1="214" y1="62" x2="390" y2="62" stroke="#262138" stroke-opacity="0.0"/>
+  <text x="226" y="59" class="mono" font-size="7.2" fill="#6a6287">PORT     STATE  SVC</text>
+  <text x="226" y="71" class="mono tm0" font-size="8.2" fill="#cfc8e8">21  /tcp  <tspan fill="#6a6287">closed</tspan> ftp</text><text x="226" y="95" class="mono tm1" font-size="8.2" fill="#cfc8e8">22  /tcp  <tspan fill="#a6e3a1">open  </tspan> ssh</text><text x="226" y="119" class="mono tm2" font-size="8.2" fill="#cfc8e8">80  /tcp  <tspan fill="#a6e3a1">open  </tspan> http</text><text x="226" y="143" class="mono tm3" font-size="8.2" fill="#cfc8e8">443 /tcp  <tspan fill="#74c7ec">open  </tspan> tls</text><text x="226" y="167" class="mono tm4" font-size="8.2" fill="#cfc8e8">8080/tcp  <tspan fill="#6a6287">closed</tspan> alt</text>
+  <text x="226" y="177" class="mono" font-size="7" fill="#a6e3a1">3 open · 2 rst</text>
   </g>
-  <circle cx="122" cy="108" r="3.2" fill="#34d399"/>
-  <circle cx="146" cy="86" r="3.5" fill="#34d399" class="blip1"/>
-  <circle cx="94" cy="98" r="3.5" fill="#38bdf8" class="blip2"/>
-  <circle cx="134" cy="140" r="3.5" fill="#f59e0b" class="blip1"/>
+  <rect x="14.5" y="42.5" width="391" height="151" rx="7.5" fill="none" stroke="#262138"/>
 
-  <!-- Terminal scan output -->
-  <rect x="206" y="54" width="180" height="108" rx="6" fill="#090d16" stroke="#1e293b"/>
-  <text x="218" y="73" class="mono" font-size="8.5" fill="#34d399">$ python nmap.py target</text>
-  <text x="218" y="92" class="mono" font-size="8.5" fill="#64748b">PORT     STATE   SERVICE</text>
-  <text x="218" y="109" class="mono" font-size="8.5" fill="#cbd5e1">22/tcp   <tspan fill="#34d399">open</tspan>    ssh</text>
-  <text x="218" y="125" class="mono" font-size="8.5" fill="#cbd5e1">80/tcp   <tspan fill="#38bdf8">open</tspan>    http</text>
-  <text x="218" y="141" class="mono" font-size="8.5" fill="#cbd5e1">443/tcp  <tspan fill="#f59e0b">open</tspan>    https</text>
-  <text x="218" y="155" class="mono" font-size="7.5" fill="#64748b">Scan done · 3 open ports</text>
-
+  <!-- Warm caption footer -->
+  <text x="18" y="218" font-size="14" font-weight="700" fill="#f2eefc">Network port scanner</text>
+  <circle cx="354.0" cy="213.5" r="4" fill="#3572A5"/>
+  <text x="402" y="217.5" class="mono" font-size="10.5" fill="#8e85ad" text-anchor="end">Python</text>
+  <text x="18" y="238" font-size="11.5" fill="#8e85ad">TCP probe scanner &amp; service discovery written in Python</text>
 </g>
-<rect x="16.5" y="38.5" width="387" height="139" rx="7.5" fill="none" stroke="#1f2937"/>
-
-<rect x="16" y="188" width="388" height="2" rx="1" fill="#1e293b"/>
-<rect x="16" y="188" width="140" height="2" rx="1" fill="url(#bar)"/>
-
-<text x="18" y="214" font-size="14.5" font-weight="700" fill="#f1f5f9">Nmap Port Scanner</text>
-<circle cx="394" cy="209.5" r="4.2" fill="#3572A5"/>
-<text x="384" y="213.5" class="mono" font-size="10.5" fill="#94a3b8" text-anchor="end">Python</text>
-<text x="18" y="234" font-size="11.5" fill="#94a3b8">Custom network reconnaissance &amp; port scanner in Python</text>
-
-<rect x="0.5" y="0.5" width="419" height="249" rx="11.5" fill="none" stroke="#283548"/>
+<rect x="0.5" y="0.5" width="419" height="253" rx="11.5" fill="none" stroke="#312b47"/>
 </svg>
