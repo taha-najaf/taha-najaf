@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="240" viewBox="0 0 880 240" role="img" aria-label="Tech stack and live GitHub telemetry for taha-najaf">
+<defs>
+  <linearGradient id="tbg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#111827"/>
+    <stop offset="100%" stop-color="#0b0f17"/>
+  </linearGradient>
+  <clipPath id="barClip"><rect x="468" y="156" width="376" height="10" rx="5"/></clipPath>
+</defs>
+<style>
+  text { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; }
+  .mono { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace; }
+</style>
+<rect width="880" height="240" rx="14" fill="url(#tbg)"/>
+
+<!-- Top header bar -->
+<rect x="0" y="0" width="880" height="38" rx="14" fill="#0b0f17" opacity="0.65"/>
+<rect x="0" y="24" width="880" height="14" fill="#0b0f17" opacity="0.65"/>
+<line x1="0" y1="38" x2="880" y2="38" stroke="#1f2937"/>
+<circle cx="24" cy="19" r="3.8" fill="#10b981"/>
+<text x="36" y="23" class="mono" font-size="10.5" fill="#cbd5e1">STACK &amp; TELEMETRY</text>
+<text x="854" y="23" class="mono" font-size="10" fill="#64748b" text-anchor="end">PUBLIC REPOS · AUTO-SYNCED</text>
+
+<!-- Left: Tech Stack Matrix -->
+<text x="36" y="68" class="mono" font-size="9.5" fill="#64748b" letter-spacing="1">AI &amp; ML</text><rect x="36.0" y="77" width="72.4" height="24" rx="6" fill="#0d1320" stroke="#283548"/><circle cx="47.0" cy="89" r="2.8" fill="#10b981"/><text x="55.0" y="93" class="mono" font-size="10.5" fill="#cbd5e1">PyTorch</text><rect x="116.4" y="77" width="94.0" height="24" rx="6" fill="#0d1320" stroke="#283548"/><circle cx="127.4" cy="89" r="2.8" fill="#f59e0b"/><text x="135.4" y="93" class="mono" font-size="10.5" fill="#cbd5e1">TensorFlow</text><rect x="218.4" y="77" width="86.8" height="24" rx="6" fill="#0d1320" stroke="#283548"/><circle cx="229.4" cy="89" r="2.8" fill="#38bdf8"/><text x="237.4" y="93" class="mono" font-size="10.5" fill="#cbd5e1">Gymnasium</text><rect x="313.2" y="77" width="62.0" height="24" rx="6" fill="#0d1320" stroke="#283548"/><circle cx="324.2" cy="89" r="2.8" fill="#34d399"/><text x="332.2" y="93" class="mono" font-size="10.5" fill="#cbd5e1">LLMs</text><text x="36" y="120" class="mono" font-size="9.5" fill="#64748b" letter-spacing="1">Systems</text><rect x="36.0" y="129" width="65.2" height="24" rx="6" fill="#0d1320" stroke="#283548"/><circle cx="47.0" cy="141" r="2.8" fill="#38bdf8"/><text x="55.0" y="145" class="mono" font-size="10.5" fill="#cbd5e1">TCP/IP</text><rect x="109.2" y="129" width="65.2" height="24" rx="6" fill="#0d1320" stroke="#283548"/><circle cx="120.2" cy="141" r="2.8" fill="#f43f5e"/><text x="128.2" y="145" class="mono" font-size="10.5" fill="#cbd5e1">OpenGL</text><rect x="182.4" y="129" width="65.2" height="24" rx="6" fill="#0d1320" stroke="#283548"/><circle cx="193.4" cy="141" r="2.8" fill="#cbd5e1"/><text x="201.4" y="145" class="mono" font-size="10.5" fill="#cbd5e1">SQLite</text><rect x="255.6" y="129" width="62.0" height="24" rx="6" fill="#0d1320" stroke="#283548"/><circle cx="266.6" cy="141" r="2.8" fill="#f59e0b"/><text x="274.6" y="145" class="mono" font-size="10.5" fill="#cbd5e1">Linux</text><text x="36" y="172" class="mono" font-size="9.5" fill="#64748b" letter-spacing="1">Languages</text><rect x="36.0" y="181" width="65.2" height="24" rx="6" fill="#0d1320" stroke="#283548"/><circle cx="47.0" cy="193" r="2.8" fill="#3572A5"/><text x="55.0" y="197" class="mono" font-size="10.5" fill="#cbd5e1">Python</text><rect x="109.2" y="181" width="62.0" height="24" rx="6" fill="#0d1320" stroke="#283548"/><circle cx="120.2" cy="193" r="2.8" fill="#f34b7d"/><text x="128.2" y="197" class="mono" font-size="10.5" fill="#cbd5e1">C++</text><rect x="179.2" y="181" width="62.0" height="24" rx="6" fill="#0d1320" stroke="#283548"/><circle cx="190.2" cy="193" r="2.8" fill="#7355dd"/><text x="198.2" y="197" class="mono" font-size="10.5" fill="#cbd5e1">C#</text><rect x="249.2" y="181" width="94.0" height="24" rx="6" fill="#0d1320" stroke="#283548"/><circle cx="260.2" cy="193" r="2.8" fill="#3178c6"/><text x="268.2" y="197" class="mono" font-size="10.5" fill="#cbd5e1">TypeScript</text>
+
+<!-- Vertical divider -->
+<line x1="436" y1="54" x2="436" y2="218" stroke="#1f2937"/>
+
+<!-- Right: Live GitHub Stats -->
+<text x="468" y="68" class="mono" font-size="9.5" fill="#64748b" letter-spacing="1">GITHUB METRICS</text>
+
+<rect x="468" y="80" width="118" height="52" rx="8" fill="#0d1320" stroke="#283548"/>
+<text x="482" y="100" class="mono" font-size="9" fill="#64748b">PUBLIC REPOS</text>
+<text x="482" y="122" font-size="20" font-weight="700" fill="#34d399">14</text>
+
+<rect x="597" y="80" width="118" height="52" rx="8" fill="#0d1320" stroke="#283548"/>
+<text x="611" y="100" class="mono" font-size="9" fill="#64748b">FOLLOWERS</text>
+<text x="611" y="122" font-size="20" font-weight="700" fill="#38bdf8">6</text>
+
+<rect x="726" y="80" width="118" height="52" rx="8" fill="#0d1320" stroke="#283548"/>
+<text x="740" y="100" class="mono" font-size="9" fill="#64748b">JOINED</text>
+<text x="740" y="120" font-size="16" font-weight="700" fill="#f59e0b">Mar 2023</text>
+
+<text x="468" y="149" class="mono" font-size="9" fill="#64748b" letter-spacing="1">LANGUAGE FOOTPRINT</text>
+<rect x="468" y="156" width="376" height="10" rx="5" fill="#1e293b"/>
+<g clip-path="url(#barClip)">
+<rect x="468.0" y="156" width="230.1" height="10" fill="#3572A5"/><rect x="698.1" y="156" width="107.5" height="10" fill="#7355dd"/><rect x="805.6" y="156" width="28.6" height="10" fill="#f34b7d"/><rect x="834.2" y="156" width="4.1" height="10" fill="#4F5D95"/><rect x="838.4" y="156" width="2.3" height="10" fill="#e16737"/><rect x="840.6" y="156" width="3.4" height="10" fill="#64748b"/>
+</g>
+<circle cx="472" cy="184" r="3.8" fill="#3572A5"/><text x="481" y="188" class="mono" font-size="10.5" fill="#cbd5e1">Python <tspan fill="#64748b">61.2%</tspan></text><circle cx="598" cy="184" r="3.8" fill="#7355dd"/><text x="607" y="188" class="mono" font-size="10.5" fill="#cbd5e1">C# <tspan fill="#64748b">28.6%</tspan></text><circle cx="724" cy="184" r="3.8" fill="#f34b7d"/><text x="733" y="188" class="mono" font-size="10.5" fill="#cbd5e1">C++ <tspan fill="#64748b">7.6%</tspan></text><circle cx="472" cy="206" r="3.8" fill="#4F5D95"/><text x="481" y="210" class="mono" font-size="10.5" fill="#cbd5e1">PHP <tspan fill="#64748b">1.1%</tspan></text><circle cx="598" cy="206" r="3.8" fill="#e16737"/><text x="607" y="210" class="mono" font-size="10.5" fill="#cbd5e1">MATLAB <tspan fill="#64748b">0.6%</tspan></text><circle cx="724" cy="206" r="3.8" fill="#64748b"/><text x="733" y="210" class="mono" font-size="10.5" fill="#cbd5e1">Other <tspan fill="#64748b">0.9%</tspan></text>
+
+<rect x="0.5" y="0.5" width="879" height="239" rx="13.5" fill="none" stroke="#283548"/>
+</svg>
